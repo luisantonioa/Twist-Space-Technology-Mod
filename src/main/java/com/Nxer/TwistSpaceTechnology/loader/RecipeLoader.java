@@ -133,7 +133,6 @@ public class RecipeLoader {
         RapidHeatExchangeRecipePool.loadRecipes();
         DeployedNanoCoreRecipePool.loadRecipes();
         SimpleFurnaceFuelPool.loadRecipes();
-        TCResearches.register();
         CrystalEssentiaRecipePool.loadRecipes();
         MegaSolarPanelFactoryRecipePool.loadRecipes();
 
@@ -151,6 +150,7 @@ public class RecipeLoader {
     }
 
     public static void loadRecipesPostInit() {
+        TCResearches.register();
         IntensifyChemicalDistorterRecipePool.loadRecipePostInit();
     }
 
